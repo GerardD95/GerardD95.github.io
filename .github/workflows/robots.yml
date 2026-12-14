@@ -1,0 +1,17 @@
+name: Update robots.txt sitemaps
+on:
+  schedule: [{ cron: "17 */6 * * *" }]
+  workflow_dispatch:
+permissions: { contents: write }
+jobs:
+  robots:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: scripts/build-robots.sh
+      - name: Commit if changed
+        run: |
+          if git diff --quiet -- robots.txt; then echo "No change"; exit 0; fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add robots.txt && git commit -m "Update robots.txt sitemaps" && git push

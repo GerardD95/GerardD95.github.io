@@ -1,0 +1,10 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://gerardd95.github.io/cra-readiness-site/sitemap.xml
+Sitemap: https://gerardd95.github.io/eu-accessibility-statement/sitemap.xml
+Sitemap: https://gerardd95.github.io/eu-einvoice-tool/sitemap.xml
+Sitemap: https://gerardd95.github.io/hiring-signals/sitemap.xml
+Sitemap: https://gerardd95.github.io/pricing-watch/sitemap.xml
+Sitemap: https://gerardd95.github.io/seller-fee-calculators/sitemap.xml
+Sitemap: https://gerardd95.github.io/zzp-calculators/sitemap.xml
